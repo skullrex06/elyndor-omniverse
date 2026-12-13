@@ -20,3 +20,5 @@ Repository Settings → Pages → Build and deployment → Deploy from a branch 
 This is an early playable simulation foundation, not a fully autonomous AI universe. Cloud AI, multiplayer synchronization, advanced ecology, diplomacy, economy, and remaining engine systems are future modules. No paid service or API key is required for this local build.
 
 World saves stay in browser local storage unless exported. Clearing browser data can erase the local save; export JSON backups regularly.
+
+<!-- deployment refresh -->
